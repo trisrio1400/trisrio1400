@@ -1,6 +1,5 @@
-
 <p align="center">
-  <img src="./profile.webp" width="180" alt="Formal Profile Photo">
+  <img src="https://github.com/trisrio1400.png" width="180" alt="Formal Profile Photo">
 </p>
 
 
