@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://github.com/trisrio1400.png" width="180" alt="Formal Profile Photo">
-</p>
-
 
 <h1 align="center">Tristan Ivan A. Del Rosario</h1>
 
